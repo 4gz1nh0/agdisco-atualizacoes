@@ -1,17 +1,17 @@
 {
- "versao": "2.7",
- "notas": "Corrigido: o WinFsp agora avisa quando é preciso reiniciar o computador para funcionar de verdade (em vez de deixar a unidade instável); corrigido também um travamento possível do instalador em segundo plano, esperando um clique que não vinha",
+ "versao": "2.8",
+ "notas": "Corrigido de raiz o pisca-pisca e a instabilidade ao digitar a senha: a unidade agora fica sempre montada na mesma letra; trancar e destrancar só troca o conteúdo por baixo, sem nunca desmontar/remontar de verdade",
  "instalador": {
   "arquivo": "Instalar_AGDisco.exe",
-  "sha256": "8a2faafe69544c34ac4cf655a92756421ac8d192101b6fa020f80f0084ee3fe0",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/f61ee2b72ed06ddf066196cc7f39de645299f142/Instalar_AGDisco.exe"
+  "sha256": "738fe0b73f1fae239a5576851e0322f8542dbdec42a8c5bce906b256d7f637be",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/51d84cae18c786ae81e860a9eacb1ce98e10a976/Instalar_AGDisco.exe"
  },
  "portatil": {
   "arquivo": "AGDisco.exe",
-  "sha256": "4b131d86839eccb59d4432cf8a07d378965d1bf72878407d7ecf8a8cae7186c2",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/f61ee2b72ed06ddf066196cc7f39de645299f142/AGDisco.exe"
+  "sha256": "cbae7f5e6263b142d3342dee2292869ed43a7b2f507e86c937343e438c0aa2f7",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/51d84cae18c786ae81e860a9eacb1ce98e10a976/AGDisco.exe"
  },
- "assinatura": "ytJ8Cq85L1cmnS5tFRC3X4rZHz86HapEyGsNl2u5b93QDiqi3jDAn1Twbp9wtZ3Om6LiLylUCTab0LilUoxaCw==",
- "publicada": 1797959563,
- "prazo": "efTJezPyMShqTKblJftEutgc1Ovc773YQb5sUNhuiKFMD4BhkDsn39ZGtkifu6vPc7vjTddI7sM+ZsheIdLzBg=="
+ "assinatura": "iEo7hPhN/J1tMf3uLeVxwo/piSZ5L+8n6vfYXLutQYLJlio31IEHq/R2v0BqL66Mvuuk1xAdRCzNYFIk/G33Cw==",
+ "publicada": 1797961774,
+ "prazo": "1lZqRXL10+ER6MNV8I6Y3jeujxzr9t1tVsL/qrBIzxtgAZv/LowNxCDQ/+njP1WygEnji8fPDMeMXcUPWBJCAA=="
 }
