@@ -1,17 +1,17 @@
 {
- "versao": "2.8",
- "notas": "Corrigido de raiz o pisca-pisca e a instabilidade ao digitar a senha: a unidade agora fica sempre montada na mesma letra; trancar e destrancar só troca o conteúdo por baixo, sem nunca desmontar/remontar de verdade",
+ "versao": "2.9",
+ "notas": "Corrige a tela em branco ao abrir: se a janela não conseguir carregar em 6 segundos, ela recarrega sozinha em vez de ficar travada",
  "instalador": {
   "arquivo": "Instalar_AGDisco.exe",
-  "sha256": "738fe0b73f1fae239a5576851e0322f8542dbdec42a8c5bce906b256d7f637be",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/51d84cae18c786ae81e860a9eacb1ce98e10a976/Instalar_AGDisco.exe"
+  "sha256": "f309570db3f6c8081597aa26859cbecdb93f2380a7c69346d4eb6f5d3bd052ea",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/a22e803ae90773aedd600b3477b44a9312946286/Instalar_AGDisco.exe"
  },
  "portatil": {
   "arquivo": "AGDisco.exe",
-  "sha256": "cbae7f5e6263b142d3342dee2292869ed43a7b2f507e86c937343e438c0aa2f7",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/51d84cae18c786ae81e860a9eacb1ce98e10a976/AGDisco.exe"
+  "sha256": "b86d11ecd96ff07665c26c982fe7ff051637922088abc7516a39785ed0e6a6b1",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/a22e803ae90773aedd600b3477b44a9312946286/AGDisco.exe"
  },
- "assinatura": "iEo7hPhN/J1tMf3uLeVxwo/piSZ5L+8n6vfYXLutQYLJlio31IEHq/R2v0BqL66Mvuuk1xAdRCzNYFIk/G33Cw==",
- "publicada": 1797961774,
- "prazo": "1lZqRXL10+ER6MNV8I6Y3jeujxzr9t1tVsL/qrBIzxtgAZv/LowNxCDQ/+njP1WygEnji8fPDMeMXcUPWBJCAA=="
+ "assinatura": "acfRLpXCcJTMNIK8NCvx0a8HfOH7vsG76XxotnkN5tlZtgxgMqGsfdHKbCE+pgK91KoJQKoXgzOe5F+8XtVCAQ==",
+ "publicada": 1797965797,
+ "prazo": "66YP1F0Bjsw0z0u7lSHubMIvrz9JtRBaF20q+C5otodZTv3CK88aoco/lW+RSrcK1ihrDnNArpEInMLUEfyGDA=="
 }
