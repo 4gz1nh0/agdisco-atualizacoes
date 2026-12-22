@@ -1,17 +1,17 @@
 {
- "versao": "2.5",
- "notas": "Melhorias: sincronização automática de pastas trazidas do Telegram, opção de sair forçado com arquivo aberto, e cadastro de senha nova direto após ler o QR.",
+ "versao": "2.6",
+ "notas": "WinFsp instalado automaticamente (sem passo manual) e corrigido o pisca-pisca da janela do Explorador ao digitar a senha",
  "instalador": {
   "arquivo": "Instalar_AGDisco.exe",
-  "sha256": "c22de0875c3046486e019b498b8864b9b5f200be33e1dd4e6c8cf122c2cbbc90",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/78f077d3ebe0750b48481db94229c9212d565907/Instalar_AGDisco.exe"
+  "sha256": "a8c4d6b93fd16ed359442a4a0afb3c3116be08fd7b1b175414b989e17c26649f",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/794020fc02499a911bb1d9c7e8139bccb0afe023/Instalar_AGDisco.exe"
  },
  "portatil": {
   "arquivo": "AGDisco.exe",
-  "sha256": "c7e36e269424a11285d6ddb348e3aecec1701cc184b0ae9b4dc0eda0f8da773d",
-  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/78f077d3ebe0750b48481db94229c9212d565907/AGDisco.exe"
+  "sha256": "29c7449a5c6cded7dadd641302fa7a97a7ccca138f2f9d7c5f51072d8f8e4649",
+  "link": "https://raw.githubusercontent.com/4gz1nh0/agdisco-atualizacoes/794020fc02499a911bb1d9c7e8139bccb0afe023/AGDisco.exe"
  },
- "assinatura": "q8wAt+g77vrWwvSzL2AkQhpLIZkHerOUmu9yartTfYtYoBoNFKmopFXCArAu5t298VQMKjUM4MDG2zBWJljKBw==",
- "publicada": 1797938034,
- "prazo": "pxklzPc0CvtksOlh1q7B9bRghyJAsb/UqOpHHjwPoK0vQZukBqx68bWFYKxwgGPKQBu9wjNruJjM303YD0JgBw=="
+ "assinatura": "+eTrLCj5OSLHFbWTZbQpGIYP9wJwvYY7L0qSGY9BchWVWTTHEAi71j64SGEpkJKcNw5np3L4wCXc3tImQoT5CA==",
+ "publicada": 1797951975,
+ "prazo": "W90hqfKmYn8EcvlEvz/xq7JUJzNBFBgNTCHBeZkgG8vp3WVlv2V44wxr6wuBxBUKnGqd0qlWO5ZDiv3wmk8ZDA=="
 }
